@@ -1,8 +1,15 @@
-Home
-Usage
-Usage: Install Guide
-Usage: User Guide
-Pitch Perfector
-Pitch Perfector: Team Roles and Contributions
-Pitch Perfector: Social Media
-Pitch Perfector: Project Evaluation
+ * [Home](https://github.com/a2198699s/pitch-perfector/wiki)
+ * [Usage](https://github.com/a2198699s/pitch-perfector/wiki/Usage)
+   * [Requirements](https://github.com/a2198699s/pitch-perfector/wiki/Requirements)
+   * [Installation Guide](https://github.com/a2198699s/pitch-perfector/wiki/Installation-Guide)
+   * [User Guide](https://github.com/a2198699s/pitch-perfector/wiki/User-Guide)
+ * [Software Design](https://github.com/a2198699s/pitch-perfector/wiki/Software-Design)
+   * [User Stories](https://github.com/a2198699s/pitch-perfector/wiki/User-Stories)
+   * [Frequency Detection](https://github.com/a2198699s/pitch-perfector/wiki/Frequency-Detection)
+   * [Pitch Shifting](https://github.com/a2198699s/pitch-perfector/wiki/Pitch-Shifting)
+ * [Pitch Perfector](https://github.com/a2198699s/pitch-perfector/wiki/Pitch-Perfector)
+   * [Team Roles & Contributions](https://github.com/a2198699s/pitch-perfector/wiki/Team-Roles-&-Contributions)
+   * [Promotion](https://github.com/a2198699s/pitch-perfector/wiki/Promotion)
+   * [Project Evaluation](https://github.com/a2198699s/pitch-perfector/wiki/Project-Evaluation)
+
+
