@@ -1,0 +1,1 @@
+Vocoding / shifting mechanics
