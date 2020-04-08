@@ -1,0 +1,1 @@
+Outline the software design of the project
