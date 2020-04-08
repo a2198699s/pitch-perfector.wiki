@@ -1,0 +1,1 @@
+Outline the hardware design of the project
