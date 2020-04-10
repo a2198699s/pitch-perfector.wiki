@@ -2,8 +2,6 @@ Welcome to the Pitch Perfector wiki
 
 For information on how to install and use the Pitch Perfector application see the [Usage](https://github.com/a2198699s/pitch-perfector/wiki/Usage) section of the wiki
 
-![Logo](https://github.com/a2198699s/pitch-perfector/blob/master/Documentation/Logo.jpg)
-
 Descriptions of the software and the hardware designs can be found at the links:
 [Software Design](https://github.com/a2198699s/pitch-perfector/blob/master/Code/Readme.md)
 and
