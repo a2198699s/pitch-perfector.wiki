@@ -4,6 +4,8 @@
 
 ### What deadlines need to be met?
 
+It was decided that the practical deadline from audio input to output  was to be 
+
 ### What is the sampling rate?
 
 ### Buffering of data: how many samples?
@@ -16,7 +18,11 @@
 
 ### What bus protocol should be used (I2C, SPI, ...)and why?
 
+The I2C protocol, specifically designed for the transfer of audio data, was used for data acquisition in the project.
+
 ### Low level implementation: kernel or userspace and why?
+
+The Linux realtime kernel was used for the project to reduce the input latency.
 
 ### Data flow from hardware to GUI to output with data formats, latencies, processing and conversions.
 
@@ -28,13 +34,21 @@
 
 ### Team structure: which roles in a team of 3 and how equal contributions are guaranteed?
 
+Regular meetings were held to discuss distribution of tasks among defined, but flexible, team roles.
+
 ### How much time is allocated to hard, software and debugging and how is this interleaved?
 
 ### Which version control software is used? How are releases / milestones done and numbered?
 
+Github has been adopted by the project. 
+
 ### What is the release strategy / publication / publicity? How is that measured and deemed to be successful?
 
+Publication for the project 
+
 ### Would users of social media or generally users would like it and share it?
+
+We have experienced a lot of activity and interaction on Twitter. For example, one of our followers who Tweeted us directly and said "@PerfectorPitch great project. I'll keep a beady eye on your progress. Keep at it. #Covid_19 doesn't seem to be slowing you down." Over the course of the project, we have accumulated 600 followers on Twitter.
 
 ### Measurement of success of the application in the context of the problem given and evaluation of it.
 
