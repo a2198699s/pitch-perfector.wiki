@@ -1,0 +1,1 @@
+Outline the design and implementation of digital filtering
