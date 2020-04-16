@@ -9,15 +9,16 @@
 * Documentation
 
 ***
-### Hanoz Bhamgara XXXXXXb
+### Hanoz Bhamgara 2191455b
 
-*
-*
-*
+* Software design
+* Digital filtering
+* Frequency analysis
+* GUI
 
 ***
-### Noah Telerman XXXXXXXt
+### Noah Telerman 2198991t
 
-*
-*
-*
+* Software design
+* Pitch shifting
+* Software testing
