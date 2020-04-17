@@ -7,4 +7,6 @@ Descriptions of the software and the hardware designs can be found at the links:
 and
 [Hardware Design](https://github.com/a2198699s/pitch-perfector/blob/master/Hardware/Readme.md)
 
+For code documentation, which is updated every commit, please see [Doxygen documentation](https://a2198699s.github.io/pitch-perfector/html/index.html)
+
 The project overview and evaluation can be found in the [Pitch Perfector](https://github.com/a2198699s/pitch-perfector/wiki/Pitch-Perfector) wiki section
