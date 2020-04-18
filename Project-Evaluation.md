@@ -2,7 +2,7 @@
 
 #### Overall  latency  permitted  between  physical event and output (control output or display of data).
 
-At 200ms delays, audio feedback becomes distracting and very noticeable. This was identified as being the hard real-time limit. An additional goal was set to reduce this latency down to <20ms using real-time techniques such as kernel scheduling, threading and callbacks.
+At 200ms delays audio feedback becomes distracting and very noticeable. This was identified as being the hard real-time limit. An additional goal was set to reduce this latency down to <20ms using real-time techniques such as kernel scheduling, threading and callbacks.
 
 #### What deadlines need to be met?
 
