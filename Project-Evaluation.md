@@ -2,6 +2,8 @@
 
 #### Overall  latency  permitted  between  physical event and output (control output or display of data).
 
+At 200ms delays, audio feedback becomes distracting and very noticeable. This was identified as being the hard real-time limit. An additional goal was set to reduce this latency down to <20ms using real-time techniques such as kernel scheduling, threading and callbacks.
+
 #### What deadlines need to be met?
 
 It was decided that the practical deadline from audio input to output  was to be 
@@ -15,6 +17,8 @@ It was decided that the practical deadline from audio input to output  was to be
 #### Post processing of data and how that introduces latencies / processor load?
 
 #### How many channels?
+
+This application uses a single channel input (microphone) and a single channel output (mono jack).
 
 #### What bus protocol should be used (I2C, SPI, ...)and why?
 
