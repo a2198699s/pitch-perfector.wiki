@@ -1,3 +1,9 @@
+## Schematic Design
+
+The schematic circuit design is shown below displaying the interfaces between the microphone, the codec, the Raspberry Pi and the output interface. Further information about the design choices behind this circuit are provided in the PCB Design section below.
+
+![Schematic](https://github.com/a2198699s/pitch-perfector/blob/master/Hardware/Design/Images/Schematic.png)
+
 ## PCB Design
 
 A single PCB was designed for this project. The function of this PCB was to take the audio input in through an ECM microphone. This audio input would then be input to the Audio codec through an RC input stage using audio-friendly polyester capacitors. The codec would then perform ADC and I2S conversion. This data would then be provided to the Raspberry Pi through the Pi header. This data would be input to the project software which would perform frequency analysis and phase vocoding of the sample. The sample would then be output to the codec through the two-way I2S bus/interface. The codec would perform DAC and output the modified audio signal to a standard auxiliary connector for playback.
