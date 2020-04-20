@@ -77,4 +77,4 @@ The application successfully captures input audio, process it in real-time and s
 
 #### Originality of the project, impact, usefulness and able to demonstrate realtime performance.
 
-Although Auto-tune itself is widely used, the benefit of PitchPerfector is the ability to apply the effect in real-time.
+Although Auto-tune itself is widely used, the benefit of PitchPerfector is the ability to apply the effect in real-time with minimal costs using a handheld and portable device as if it were happening in the microphone itself.
