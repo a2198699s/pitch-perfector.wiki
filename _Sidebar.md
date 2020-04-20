@@ -2,7 +2,6 @@
  * [Usage](https://github.com/a2198699s/pitch-perfector/wiki/Usage)
    * [Requirements](https://github.com/a2198699s/pitch-perfector/wiki/Requirements)
    * [Installation Guide](https://github.com/a2198699s/pitch-perfector/wiki/Installation-Guide)
-   * [User Guide](https://github.com/a2198699s/pitch-perfector/wiki/User-Guide)
  * [Software Design](https://github.com/a2198699s/pitch-perfector/wiki/Software-Design)
    * [User Stories](https://github.com/a2198699s/pitch-perfector/wiki/User-Stories)
    * [Frequency Detection](https://github.com/a2198699s/pitch-perfector/wiki/Frequency-Detection)
