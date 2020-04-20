@@ -4,9 +4,9 @@
 ### Andrew Smith 2198699s
 
 * Hardware design
-* Project issues and Github management
-* Social media manager
-* Documentation
+* Project issues and Github/CI management
+* Documentation and Doxygen
+* Social media manager/promotion
 
 ***
 ### Hanoz Bhamgara 2191455b
