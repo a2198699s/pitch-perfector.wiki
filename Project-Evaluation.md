@@ -73,5 +73,8 @@ We have experienced a lot of activity and interaction on Twitter. For example, o
 
 #### Measurement of success of the application in the context of the problem given and evaluation of it.
 
+The application successfully captures input audio, process it in real-time and shifts it to the correct note as set out in the project aim.
+
 #### Originality of the project, impact, usefulness and able to demonstrate realtime performance.
 
+Although Auto-tune itself is widely used, the benefit of PitchPerfector is the ability to apply the effect in real-time.
