@@ -2,8 +2,6 @@ Pitch Perfector uses the [FFTW3](http://www.fftw.org/) (Fastest Fourier Transfor
 
 ![FFTW3 GUI](https://github.com/a2198699s/pitch-perfector/blob/master/Documentation/FFTW3.jpeg)
 
-Buffer sizes?
+Buffer sizes: we use a buffer size of 512 samples at a sampling rate of 44100Hz. This is done to strike a balance between the frequency and temporal resolutions of PitchPerfector. This gives us a frequency resolution of ~86Hz per sample, and a maximum temporal resolution of ~0.012 seconds per buffer (not including processing time).
 
-Latency?
-
-Information gathered?
+The frequency spectrums gathered are then analysed by our vocoder class and used to shift the incoming audio into a quantised musical key.
