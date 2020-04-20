@@ -2,19 +2,22 @@
 
 #### Overall  latency  permitted  between  physical event and output (control output or display of data).
 
-At 200ms delays, audio feedback becomes distracting and very noticeable. This was identified as being the hard real-time limit for our project. Audio must be acquired, shifted and returned to the user within this time-frame
+At 200ms delays, audio feedback becomes distracting and very noticeable. This was identified as being the hard real-time limit for our project. Audio must be acquired, shifted, and returned to the user within this time-frame
 
 However, a trained musician can detect latencies around 20ms. An additional goal was set to reduce this latency down to <20ms using real-time techniques such as threading and callbacks. Although we were able to reduce our latency below this limit only at the expense of the accuracy of the frequency detection. A compromise was found with latencies of slightly above 40ms, which is noticeable to a trained ear, but still reasonable hard to detect.
 
 #### What deadlines need to be met?
 
-It was decided that the practical deadline from audio input to output  was to be 
+It was decided that the practical deadline from audio input to output was to be <<200ms, with a softer goal of <20ms. However, we deemed anything under around 50ms to be a success.
 
 #### What is the sampling rate?
+Sampling was performed at 44100Hz in order to have high quality audio data while keeping the data-rate into the pi, and thus the amount of processing required, at a minimum. 
 
 #### Buffering of data: how many samples?
+Data was taken either in buffers of 512 samples for maximum temporal resolution with poor frequency resolution, or - in most cases - at 2048 samples to achieve a good frequency resolution while keeping temporal latency under 50ms.
 
 #### How does the buffering impact on the realtime performance and how much latency is introduced?
+
 
 #### Post processing of data and how that introduces latencies / processor load?
 
