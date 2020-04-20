@@ -41,6 +41,9 @@ The Linux realtime kernel was used for the project to reduce the input latency.
 #### How to implement the GUI? Permitted refresh rate and latency resulted from it.
 
 #### Structure of the software in classes, associated unit tests to turn it into reliable software.
+Our software was implemented in 3 distinct classes. The vocoder class: which analyses and manipulated the frequency spectrums; the fft class: which takes audio buffers from either the RtAudio API or the vocoder class and performs forward and inverse fourier transforms on them using the FFTW3 library; and the dispatch class: This class is used as a 'work-around' for the callback functionality of the RtAudio Api, which only accepts a function and not objects. The dispatch class collects the fft and vocoder objects when it is instantiated, and contains a static method (performing the entire pitch shifting process) which can be passed to the API.
+
+Tests were developed for all of the classes, along with an end to end testing suit to ensure that every method was doing what was intended, and that the system could operate under real-time constraints. This involved testing functions with pre-generated signals of known frequencies, and testing the software using the rtaudio API with a constant output of information from the classes.
 
 #### Team structure: which roles in a team of 3 and how equal contributions are guaranteed?
 
