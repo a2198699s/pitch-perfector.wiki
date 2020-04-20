@@ -38,22 +38,23 @@ The Linux realtime kernel was used for the project to reduce the input latency.
 
 #### Team structure: which roles in a team of 3 and how equal contributions are guaranteed?
 
-Regular meetings were held to discuss distribution of tasks among defined, but flexible, team roles.
+Regular meetings were held to discuss distribution of tasks among defined, but flexible, team roles. See the Team Roles and Contributions [wiki](https://github.com/a2198699s/pitch-perfector/wiki/Team-Roles-&-Contributions) for more details.
 
 #### How much time is allocated to hard, software and debugging and how is this interleaved?
 
 #### Which version control software is used? How are releases / milestones done and numbered?
 
-Github has been adopted by the project. 
+Github has been adopted by the project. The first release of the project (v1.0) was made on the 20th April 2020. There are a number of further improvement activities which have been added to the [Further Improvements milestone](https://github.com/a2198699s/pitch-perfector/milestones) to be completed after the project deadline.
 
 #### What is the release strategy / publication / publicity? How is that measured and deemed to be successful?
 
-Publication for the project 
+Pitch Perfector is an open-source project primarily maintained on GitHub. Releases have been used to maintain steady versions of the software. The project has been publicized on a number of social media channels, namely YouTube and Twitter.
 
 #### Would users of social media or generally users would like it and share it?
 
-We have experienced a lot of activity and interaction on Twitter. For example, one of our followers who Tweeted us directly and said "@PerfectorPitch great project. I'll keep a beady eye on your progress. Keep at it. #Covid_19 doesn't seem to be slowing you down." Over the course of the project, we have accumulated 600 followers on Twitter.
+We have experienced a lot of activity and interaction on Twitter. For example, one of our followers who Tweeted us directly and said `"@PerfectorPitch great project. I'll keep a beady eye on your progress. Keep at it. #Covid_19 doesn't seem to be slowing you down."` Over the course of the project, we have accumulated over 600 followers on Twitter including tech enthusiasts, promotion accounts and some other interesting accounts.
 
 #### Measurement of success of the application in the context of the problem given and evaluation of it.
 
 #### Originality of the project, impact, usefulness and able to demonstrate realtime performance.
+
