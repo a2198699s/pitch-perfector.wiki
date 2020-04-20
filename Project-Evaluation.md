@@ -17,9 +17,10 @@ Sampling was performed at 44100Hz in order to have high quality audio data while
 Data was taken either in buffers of 512 samples for maximum temporal resolution with poor frequency resolution, or - in most cases - at 2048 samples to achieve a good frequency resolution while keeping temporal latency under 50ms.
 
 #### How does the buffering impact on the realtime performance and how much latency is introduced?
-
+Buffering is the main cause of latency in PitchPerfector, introducing up to 46ms of latency at the highest frequency resolution, or 11ms at the lowest frequency resolution.
 
 #### Post processing of data and how that introduces latencies / processor load?
+Due to the high latency caused by buffering we were forced to minimise processing latency as much as possible. In order to do this, the FFTW3 library was used to perform fourier transforms. Despite being harder to use than other FFT libraries (KISS FFT for example), its low latency fft performance allowed us to maintain a reasonable latency even with our large buffer sizes.
 
 #### How many channels?
 
