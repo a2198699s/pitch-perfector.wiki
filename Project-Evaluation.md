@@ -52,7 +52,7 @@ Pitch Perfector is an open-source project primarily maintained on GitHub. Releas
 
 #### Would users of social media or generally users would like it and share it?
 
-We have experienced a lot of activity and interaction on Twitter. For example, one of our followers who Tweeted us directly and said `"@PerfectorPitch great project. I'll keep a beady eye on your progress. Keep at it. #Covid_19 doesn't seem to be slowing you down."` Over the course of the project, we have accumulated over 600 followers on Twitter including tech enthusiasts, promotion accounts and some other interesting accounts.
+We have experienced a lot of activity and interaction on Twitter. For example, one of our followers who Tweeted us directly and said `"@PerfectorPitch great project. I'll keep a beady eye on your progress. Keep at it. #Covid_19 doesn't seem to be slowing you down."` Over the course of the project, we have accumulated over 600 followers on Twitter including tech enthusiasts, promotion accounts and some other interesting accounts. See the [Promotion](https://github.com/a2198699s/pitch-perfector/wiki/Promotion) Wiki section for more details.
 
 #### Measurement of success of the application in the context of the problem given and evaluation of it.
 
