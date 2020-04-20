@@ -1,5 +1,7 @@
 #### Assessment of the responsiveness of the application in the context of the task / environment.
 
+A latency of around 20ms was chosen as this delay time would not be noticeable. However, in order to achieve this the maximum frequency resolution acheivable was 86Hz which would not be small enough to distinguish individual notes. As described in the next section,the deadline was compromised to 40ms in order to achieve a higher frequency resolution.
+
 #### Overall  latency  permitted  between  physical event and output (control output or display of data).
 
 At 200ms delays, audio feedback becomes distracting and very noticeable. This was identified as being the hard real-time limit for our project. Audio must be acquired, shifted, and returned to the user within this time-frame. However, a trained musician can detect latencies around 20ms. An additional goal was set to reduce this latency down to <20ms using real-time techniques such as threading and callbacks. Although we were able to reduce our latency below this limit only at the expense of the accuracy of the frequency detection. A compromise was found with latencies of slightly above 40ms, which is noticeable to a trained ear, but still reasonable hard to detect.
@@ -30,13 +32,19 @@ The I2C protocol, specifically designed for the transfer of audio data, was used
 
 #### Low level implementation: kernel or userspace and why?
 
-The Linux realtime kernel was used for the project to reduce the input latency. It modifies the inbuilt prioritisation of the input stream to optomise performance.
+The Linux realtime kernel was used for the project to reduce the input latency. It modifies the inbuilt prioritisation of the input stream to optimise performance.
 
 #### Data flow from hardware to GUI to output with data formats, latencies, processing and conversions.
 
+I2S data is captured through the pins on the raspberry Pi. The I2S data is converted to wave form audio and then processed with FFTs. The GUI displays both the waveform audio and the FFT data. Originally the audio output was to be done through the custom hardware but due to the changes in circumstances the built in DAC and AUX output on the raspberry pi was used. 
+
 #### How many threads are needed and/or how can the load be distributed to allow a responsive application?
 
+3 Threads are used. One to obtain data which then uses a callback function to process the incoming data. The third is used for the GUI.
+
 #### How to implement the GUI? Permitted refresh rate and latency resulted from it.
+
+A refresh rate of 10ms is used.
 
 #### Structure of the software in classes, associated unit tests to turn it into reliable software.
 Our software was implemented in 3 distinct classes. The vocoder class: which analyses and manipulated the frequency spectrums; the fft class: which takes audio buffers from either the RtAudio API or the vocoder class and performs forward and inverse fourier transforms on them using the FFTW3 library; and the dispatch class: This class is used as a 'work-around' for the callback functionality of the RtAudio Api, which only accepts a function and not objects. The dispatch class collects the fft and vocoder objects when it is instantiated, and contains a static method (performing the entire pitch shifting process) which can be passed to the API.
