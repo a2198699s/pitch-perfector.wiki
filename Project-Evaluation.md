@@ -32,7 +32,7 @@ The I2C protocol, specifically designed for the transfer of audio data, was used
 
 #### Low level implementation: kernel or userspace and why?
 
-The Linux realtime kernel was used for the project to reduce the input latency.
+The Linux realtime kernel was used for the project to reduce the input latency. It modifies the inbuilt prioritisation of the input stream to optomise performance.
 
 #### Data flow from hardware to GUI to output with data formats, latencies, processing and conversions.
 
@@ -50,6 +50,8 @@ Tests were developed for all of the classes, along with an end to end testing su
 Regular meetings were held to discuss distribution of tasks among defined, but flexible, team roles. See the [Team Roles and Contributions Wiki](https://github.com/a2198699s/pitch-perfector/wiki/Team-Roles-&-Contributions) for more details.
 
 #### How much time is allocated to hard, software and debugging and how is this interleaved?
+
+The team roles that were established were one hardware designer and two software designers. Some non-custom hardware was acquired at the start of the project to allow for any software development to be tested. This would allow for both processes to continue without relying on the other. The [custom hardware](https://github.com/a2198699s/pitch-perfector/wiki/Custom-Hardware), which was unfortunately ceased due to the shutting of the University preventing the reprinting of the PCB, was postponed indefinitely. At this point, the team decided, in collaboration with the project supervisors, that the non-custom hardware would be used for the project. The team member in charge of hardware design transitioned into a role focusing on the build system and documentation of the project. The software for the project is in continuous development with a number of additional features outlined for the next release.
 
 #### Which version control software is used? How are releases / milestones done and numbered?
 
