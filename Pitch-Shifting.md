@@ -1,1 +1,3 @@
-Vocoding / shifting mechanics
+By using custom functions, PitchPerfector analyses the frequency spectrums from FFTW3 and compares the fundamental frequency of the spectrum to the expected frequencies from a user-defined musical key. 
+
+PitchPerfector then shifts the spectrum to align your voice with the nearest of these notes, and FFTW3 is utilised to revert the frequency spectrum back to a time domain signal. This ensures that no matter what you sing, you'll always be in key!
