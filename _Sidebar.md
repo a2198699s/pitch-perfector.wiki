@@ -8,6 +8,7 @@
    * [Frequency Detection](https://github.com/a2198699s/pitch-perfector/wiki/Frequency-Detection)
    * [Pitch Shifting](https://github.com/a2198699s/pitch-perfector/wiki/Pitch-Shifting)
    * [Digital Filtering](https://github.com/a2198699s/pitch-perfector/wiki/Digital-Filtering)
+   * [GUI Design](https://github.com/a2198699s/pitch-perfector/wiki/GUI-Design)
  * [Hardware Design](https://github.com/a2198699s/pitch-perfector/wiki/Hardware-Design)
    * [Custom Hardware](https://github.com/a2198699s/pitch-perfector/wiki/Custom-Hardware)
    * [Alternative Hardware](https://github.com/a2198699s/pitch-perfector/wiki/Alternative-Hardware)
