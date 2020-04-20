@@ -1,1 +1,0 @@
-How to use the system (e.g. using the GUI)
