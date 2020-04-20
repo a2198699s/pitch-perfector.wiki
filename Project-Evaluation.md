@@ -44,7 +44,7 @@ Regular meetings were held to discuss distribution of tasks among defined, but f
 
 #### Which version control software is used? How are releases / milestones done and numbered?
 
-Github has been adopted by the project. The first release of the project (v1.0) was made on the 20th April 2020. There are a number of further improvement activities which have been added to the [Further Improvements milestone](https://github.com/a2198699s/pitch-perfector/milestones) to be completed after the project deadline.
+Github has been adopted by the project. The first release of the project ([v1.0](https://github.com/a2198699s/pitch-perfector/releases)) was made on the 20th April 2020. There are a number of further improvement activities which have been added to the [Further Improvements milestone](https://github.com/a2198699s/pitch-perfector/milestones) to be completed after the project deadline.
 
 #### What is the release strategy / publication / publicity? How is that measured and deemed to be successful?
 
