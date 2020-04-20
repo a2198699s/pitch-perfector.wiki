@@ -38,7 +38,7 @@ The Linux realtime kernel was used for the project to reduce the input latency.
 
 #### Team structure: which roles in a team of 3 and how equal contributions are guaranteed?
 
-Regular meetings were held to discuss distribution of tasks among defined, but flexible, team roles. See the Team Roles and Contributions [wiki](https://github.com/a2198699s/pitch-perfector/wiki/Team-Roles-&-Contributions) for more details.
+Regular meetings were held to discuss distribution of tasks among defined, but flexible, team roles. See the [Team Roles and Contributions Wiki](https://github.com/a2198699s/pitch-perfector/wiki/Team-Roles-&-Contributions) for more details.
 
 #### How much time is allocated to hard, software and debugging and how is this interleaved?
 
@@ -52,7 +52,7 @@ Pitch Perfector is an open-source project primarily maintained on GitHub. Releas
 
 #### Would users of social media or generally users would like it and share it?
 
-We have experienced a lot of activity and interaction on Twitter. For example, one of our followers who Tweeted us directly and said `"@PerfectorPitch great project. I'll keep a beady eye on your progress. Keep at it. #Covid_19 doesn't seem to be slowing you down."` Over the course of the project, we have accumulated over 600 followers on Twitter including tech enthusiasts, promotion accounts and some other interesting accounts. See the [Promotion](https://github.com/a2198699s/pitch-perfector/wiki/Promotion) Wiki section for more details.
+We have experienced a lot of activity and interaction on Twitter. For example, one of our followers who Tweeted us directly and said `"@PerfectorPitch great project. I'll keep a beady eye on your progress. Keep at it. #Covid_19 doesn't seem to be slowing you down."` Over the course of the project, we have accumulated over 600 followers on Twitter including tech enthusiasts, promotion accounts and some other interesting accounts. See the [Promotion Wiki](https://github.com/a2198699s/pitch-perfector/wiki/Promotion) section for more details.
 
 #### Measurement of success of the application in the context of the problem given and evaluation of it.
 
