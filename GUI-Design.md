@@ -1,0 +1,1 @@
+Outline the design of the gui with screenshots and a description
