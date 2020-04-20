@@ -2,7 +2,8 @@
 
 #### Overall  latency  permitted  between  physical event and output (control output or display of data).
 
-At 200ms delays audio feedback becomes distracting and very noticeable. This was identified as being the hard real-time limit. An additional goal was set to reduce this latency down to <20ms using real-time techniques such as kernel scheduling, threading and callbacks.
+At 200ms delays audio feedback becomes distracting and very noticeable. This was identified as being the hard real-time limit for our project. 
+However, a trained musician can detect latencies around 20ms. An additional goal was set to reduce this latency down to <20ms using real-time techniques such as threading and callbacks. Although we were able to reduce our latency below this limit only at the expense of the accuracy of the frequency detection. A compromise was found with latencies of slightly above 40ms, which is noticeable to a trained ear, but still reasonable hard to detect.
 
 #### What deadlines need to be met?
 
