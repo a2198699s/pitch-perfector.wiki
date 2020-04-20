@@ -4,7 +4,7 @@
 ### Andrew Smith 2198699s
 
 * Hardware design
-* Project issues and Github/CI management
+* Project issues, GitHub and CI management
 * Documentation and Doxygen
 * Social media manager/promotion
 
